@@ -6,16 +6,41 @@ All statistics are loaded dynamically from output/results_summary.json and data_
 
 from __future__ import annotations
 
+import io
 import json
 import subprocess
 from pathlib import Path
 
-from pypdf import PdfReader
+from PIL import Image
+from pypdf import PdfReader, PdfWriter
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 OUT_DIR = BASE_DIR / "output"
 FIG_DIR = OUT_DIR / "figures"
 EDGE_BIN = "/Applications/Microsoft Edge.app/Contents/MacOS/Microsoft Edge"
+
+
+def optimize_pdf(pdf_path: Path, max_img_width: int = 1600, jpeg_quality: int = 84) -> None:
+    """Compress embedded chart images & object streams so PDF renders smoothly on GitHub (<5 MB)."""
+    orig_kb = pdf_path.stat().st_size / 1024
+    reader = PdfReader(str(pdf_path))
+    writer = PdfWriter()
+    writer.append(reader)
+    for page in writer.pages:
+        for img in page.images:
+            im = Image.open(io.BytesIO(img.data)).convert("RGB")
+            if im.width > max_img_width:
+                ratio = max_img_width / im.width
+                im = im.resize((max_img_width, int(im.height * ratio)), Image.Resampling.LANCZOS)
+            img.replace(im, quality=jpeg_quality)
+        page.compress_content_streams()
+    writer.compress_identical_objects(remove_duplicates=True, remove_unreferenced=True)
+    tmp_path = pdf_path.with_suffix(".tmp.pdf")
+    with tmp_path.open("wb") as f:
+        writer.write(f)
+    tmp_path.replace(pdf_path)
+    new_kb = pdf_path.stat().st_size / 1024
+    print(f"  Optimized {pdf_path.name}: {orig_kb:.1f} KB -> {new_kb:.1f} KB ({new_kb / 1024:.2f} MB)")
 
 
 def render_pdf(html_path: Path, pdf_path: Path) -> int:
@@ -30,6 +55,7 @@ def render_pdf(html_path: Path, pdf_path: Path) -> int:
     proc = subprocess.run(cmd, capture_output=True, text=True, timeout=120)
     if proc.returncode != 0 or not pdf_path.exists():
         raise RuntimeError(f"Edge PDF export failed for {pdf_path.name}: {proc.stderr}")
+    optimize_pdf(pdf_path)
     pages = len(PdfReader(str(pdf_path)).pages)
     print(f"  Generated {pdf_path.name} -> {pages} page(s), {pdf_path.stat().st_size / 1024:.1f} KB")
     return pages
@@ -716,7 +742,7 @@ def build_report_html(r: dict, audit: dict) -> str:
 </div>
 
 <div class="disclaimer" style="margin-top:3pt; padding-top:3pt; font-size:6.0pt; line-height:1.25;">
-  <strong>数据合规、复现与免责声明：</strong>公开数据与全部 Python 源代码（<code>01_fetch_data.py</code> → <code>02_econometrics.py</code> → <code>03_make_charts.py</code> → <code>04_build_pdf.py</code>）已实现端到端复现；依据终端数据许可规范，原始 Wind 导出工作簿仅保留于本地（已加入 <code>.gitignore</code>），不随公开仓库分发。本报告为作者个人独立完成的学术与求职研究样稿（Work Sample），所有实证结论基于历史数据测算，不构成任何投资建议或金融机构官方观点。
+  <strong>数据合规、复现与免责声明：</strong>公开数据与全部 Python 源代码（<code>01_fetch_data.py</code> → <code>02_econometrics.py</code> → <code>03_make_charts.py</code> → <code>04_build_pdf.py</code>）已实现端到端复现；依据终端数据许可规范，原始 Wind 导出工作簿仅保留于本地（已加入 <code>.gitignore</code>），不随公开仓库分发。本报告为作者个人独立完成的宏观实证研究样稿（Independent Research Work Sample），所有实证结论基于历史数据测算，不构成任何投资建议或金融机构官方观点。
 </div>
 
 </body>

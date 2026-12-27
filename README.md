@@ -5,14 +5,14 @@
 > Cross-Market Empirical Research on Gold Pricing Regimes, China–US Rate Spreads, SGE Mainboard vs. International Board Spreads, and Cross-Border Hedging (2016–2026)
 
 ![Sample](https://img.shields.io/badge/Sample-2016--2026-1B365D?style=flat-square)
-![Series](https://img.shields.io/badge/Data_Series-36_(Wind_%2B_FRED_%2B_Yahoo_%2B_SHFE)-2A7B88?style=flat-square)
+![Series](https://img.shields.io/badge/Data_Series-36_%28Wind_%2B_FRED_%2B_Yahoo_%2B_SHFE%29-2A7B88?style=flat-square)
 ![Charts](https://img.shields.io/badge/Figures-12_×_300_DPI-C8962E?style=flat-square)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)
 
 **Author:** Chenhao Xi (NYU Stern MS in Quantitative Finance)  
 **Sample Window:** `2016-01-01` to `2026-12-24` (`2,865` LBMA trading days · `2,668` SGE `Au99.99` days · `573` weekly observations · `43` quarterly WGC observations · `131` monthly PBOC observations)  
-**Full Report:** [Macro_Work_Sample_USD_Gold_CNH.pdf](./output/Macro_Work_Sample_USD_Gold_CNH.pdf) *(13 pages, Chinese, institutional layout)*
+**Full Report:** [Macro_Work_Sample_USD_Gold_CNH.pdf](./output/Macro_Work_Sample_USD_Gold_CNH.pdf) · [Direct Download (Raw PDF)](https://raw.githubusercontent.com/yeshiwuyu233/macro-usd-gold-cnh-research/main/output/Macro_Work_Sample_USD_Gold_CNH.pdf) *(13 pages, Chinese, institutional layout)*
 
 ---
 
@@ -24,7 +24,7 @@ This repository implements an end-to-end, reproducible Python empirical pipeline
 | :--- | :--- | :--- |
 | **Endogenous Structural Break** | **`2022-03-25`** identified simultaneously in both **COMEX (`F = 6.32***`)** and **LBMA Spot (`F = 6.32***`)** | Sup-F scan (Andrews 2003 corrigendum crit: `1% = 4.532`, `5% = 3.664`). Peak-cutoff interaction `ΔDFII10 × Post` = **`+8.88***`** (COMEX) / **`+8.44***`** (LBMA); p-values unadjusted for break-date search. |
 | **Official vs. ETF Demand Shift** | WGC global central bank net purchases rose **`2.19×`** (`114.2 → 249.6 t/Q`, `p < 0.001`; `4,742.2 t` cumulative `2022–2026Q3`) | During `2022–2024`, `SPDR GLD` fell `-103.1 t` while central banks bought `+3,217.1 t` and LBMA Spot rose `+45.7%`. Adding weekly `SPDR + CFTC` lifts post-2022 LBMA `R²` from `0.149 → 0.265` (`ΔR² = +0.116`). Multi-frequency complementary evidence, not causal decomposition. |
-| **China–US 10Y Spread & FX** | CFETS 10Y (`M0325687`) minus US 10Y (`DGS10`) inverted from **`+129 bp`** (`2016–2021`) to **`-176 bp`** (`2022–2026`); exact same-day **`-350.69 bp`** (`2026-12-22`) | Weekly `Δln(USD/CNH)` remains driven by `Δln(DXY)` (`β = +0.335`, `t = 13.09***`), while weekly `ΔSpread` is insignificant (`p = 0.106`). Level correlation `r = -0.553` (full sample). |
+| **China–US 10Y Spread & FX** | CFETS 10Y (`M0325687`) minus US 10Y (`DGS10`) inverted from **`+129.8 bp`** (`2016–2021`) to **`-176.2 bp`** (`2022–2026`); exact same-day **`-350.69 bp`** (`2026-12-22`) | Weekly `Δln(USD/CNH)` remains driven by `Δln(DXY)` (`β = +0.335`, `t = 13.09***`), while weekly `ΔSpread` is insignificant (`p = 0.106`). Level correlation `r = -0.553` (full sample). |
 | **3-Factor RMB Gold Decomposition** | `2026` weekly-endpoint `Au99.99` = **`-23.91%`** (`LBMA -21.45%`, `FX -4.46%`, `Prem +2.00%`); calendar-year `2025-12-31 → 2026-12-24` = **`-21.59%`** | Exact telescoping log-ratio identity (max annual error **`2.84e-14 pp`**). Currency hedge buffer `2·Cov(LBMA, FX)` weakened from **`-54.8`** (`2022–2025`, `r = -0.422`) to **`-13.9`** (`2026 YTD`, `r = -0.144`). |
 | **SGE Mainboard vs. Intl. Board** | Across **`2,085`** paired active days, `iAu99.99` LBMA-premium volatility is **`23%` lower** (`0.92%` vs. `1.19%`) and `p90` tail premium is **`43%` lower** (`1.15%` vs. `2.02%`) | Descriptive comparison post volume-cleaning. `iAu99.99` share of combined Mainboard + Intl. volume fell from **`7.3%`** (`2016–2019`) to **`4.7%`** (`2024–2026`). Mainboard ARX(1) half-life `0.81` weeks; asymmetric sensitivity on CNH depreciation (`t = 2.03**`). |
 | **Cross-Border Spot Hedge & Playbook** | Dual-leg (`LBMA + USD/CNH`) expanding-window OOS hedge effectiveness rises from **`60.0%`** (`1W`) to **`95.1%`** (`12W`, resid. vol `3.40%`, `n = 421`) | Pre-cost theoretical HE (in-sample 12W: `95.3%`, vs. single-leg `83.5%`). Lookahead-free `t-1` macro quadrant places `2026-12-18` in **Q4**; strict common-sample `Q4 → Q1` 12W means (`n = 5`): `NDX +4.67%`, `Au99.99 +2.86%`, `LBMA +1.17%`. |
@@ -94,8 +94,8 @@ Total raw series integrated: **`36`** (`18` FRED + `4` Yahoo Finance + `1` Sina 
 
 | Source | Count | Tickers / Identifiers |
 | :--- | :---: | :--- |
-| **Wind EDB** | 5 (+2 X-check) | `M0010048` (PBOC gold reserves), `S0105520` (SPDR GLD oz), `S0116174` (WGC global CB net purchases t), `S0240434` / `S0240435` (CFTC Managed Money Long/Short), `M0325687` (CFETS / ChinaMoney 10Y CGB yield); cross-check `S0035819` / `S0035825` |
-| **Wind WSD** | 6 (+2 vol) | `AU9999.SGE` (Mainboard close & vol), `IAU9999.SGE` (Intl. Board close & vol), `SPTAUUSDOZ.IDC` (LBMA Spot Gold), `USDCNY.IB` (CFETS onshore spot), `USDCNH.FX` (offshore spot) |
+| **Wind EDB** | 6 (+2 X-check) | `M0010048` (PBOC gold reserves), `S0105520` (SPDR GLD oz), `S0116174` (WGC global CB net purchases t), `S0240434` / `S0240435` (CFTC Managed Money Long/Short), `M0325687` (CFETS / ChinaMoney 10Y CGB yield); cross-check `S0035819` / `S0035825` |
+| **Wind WSD** | 7 (5 price/FX + 2 vol) | `AU9999.SGE` (Mainboard close & vol), `IAU9999.SGE` (Intl. Board close & vol), `SPTAUUSDOZ.IDC` (LBMA Spot Gold), `USDCNY.IB` (CFETS onshore spot), `USDCNH.FX` (offshore spot) |
 | **FRED** | 18 | `DFII10`, `DGS10`, `DGS2`, `T10YIE`, `DFF`, `DTWEXBGS`, `DEXCHUS`, `DEXJPUS`, `DCOILWTICO`, `VIXCLS`, `WALCL`, `WTREGEN`, `RRPONTSYD`, `NFCI`, `BAA10Y`, `GFDEBTN`, `M2SL`, `CPIAUCSL` |
 | **Yahoo Finance** | 4 | `GC=F` (COMEX Gold), `DX-Y.NYB` (DXY), `CNH=F` (CME USD/CNH futures), `^NDX` (Nasdaq 100) |
 | **Sina / SHFE** | 1 | `SHFE AU0` (Shanghai Gold Futures continuous active contract, robustness benchmark) |

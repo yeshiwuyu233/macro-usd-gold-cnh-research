@@ -273,7 +273,12 @@ def _clean_dated_df(df: pd.DataFrame, date_col: int | str, col_map: dict[int | s
 
 def load_wind_workbook(path: Path) -> tuple[dict[str, pd.Series], dict]:
     if not path.exists():
-        raise FileNotFoundError(f"Wind workbook not found at {path}")
+        raise FileNotFoundError(
+            f"Wind workbook not found at {path}.\n"
+            "Per Wind terminal data licensing rules, raw Excel exports are excluded from the public repository.\n"
+            "To reproduce locally, export the Wind EDB/WSD tickers listed in README.md to that path; "
+            "otherwise inspect pre-computed outputs in output/results_summary.json and data/processed/data_audit.json."
+        )
 
     print(f"\n=== Loading Wind Institutional Workbook: {path.name} ===")
     wind_audit: dict = {
