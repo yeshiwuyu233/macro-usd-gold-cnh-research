@@ -1,20 +1,27 @@
-[English](./README.md) | **简体中文**
+<div align="center">
 
 # 强美元、实际利率脱锚与人民币黄金定价
 
-> 黄金定价权变迁、中美利差汇率传导及 SGE 主板/国际板价差与跨市场套保实证（2016–2026）
+**黄金定价权变迁、中美利差汇率传导及 SGE 主板/国际板价差与跨市场套保实证（2016–2026）**
 
-![Sample](https://img.shields.io/badge/样本区间-2016--2026-1B365D?style=flat-square)
-![Series](https://img.shields.io/badge/数据序列-36条_%28Wind_%2B_FRED_%2B_Yahoo_%2B_SHFE%29-2A7B88?style=flat-square)
-![Charts](https://img.shields.io/badge/图表输出-12张_300_DPI-C8962E?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)
+[English](README.md) · **简体中文**
 
-**作者：** 奚晨皓（NYU Stern 量化金融理学硕士在读）  
-**样本区间：** `2016-01-01` 至 `2026-12-24`（`2,865` 伦敦金交易日 · `2,668` 上金所 `Au99.99` 交易日 · `573` 周 · `43` 季度 WGC · `131` 月度 PBOC）  
-**完整研报：** [在线预览 PDF](./output/Macro_Work_Sample_USD_Gold_CNH.pdf) · [直接下载（Raw PDF）](https://raw.githubusercontent.com/yeshiwuyu233/macro-usd-gold-cnh-research/main/output/Macro_Work_Sample_USD_Gold_CNH.pdf)（*13 页机构级排版*）
+[![Sample](https://img.shields.io/badge/样本区间-2016--2026-1B365D?style=flat-square)](data/processed/data_audit.json)
+[![Series](https://img.shields.io/badge/数据序列-36条多源序列-2A7B88?style=flat-square)](data/processed/data_audit.json)
+[![Figures](https://img.shields.io/badge/图表输出-12张_300_DPI-C8962E?style=flat-square)](output/figures)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square)](requirements.txt)
+[![License: MIT](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)](LICENSE)
+
+[核心摘要](#核心摘要与关键结果) · [图表预览](#核心图表预览) · [十大模块](#研究架构与十大模块结果总览) · [一键复现](#一键复现)
+
+[在线预览 PDF（13 页）](output/Macro_Work_Sample_USD_Gold_CNH.pdf) · [直接下载（Raw PDF）](https://raw.githubusercontent.com/yeshiwuyu233/macro-usd-gold-cnh-research/main/output/Macro_Work_Sample_USD_Gold_CNH.pdf)
+
+</div>
 
 ---
+
+**作者：** 奚晨皓（NYU Stern 量化金融理学硕士在读）  
+**样本区间：** `2016-01-01` 至 `2026-12-24`（`2,865` 伦敦金交易日 · `2,668` 上金所 `Au99.99` 交易日 · `573` 周 · `43` 季度 WGC · `131` 月度 PBOC）
 
 ## 核心摘要与关键结果
 
@@ -156,4 +163,4 @@ python src/04_build_pdf.py
 - **数据合规：** 本公开仓库不包含任何 Wind 原始 Excel 工作簿或含 Wind 时序的导出 CSV 文件，仅保留聚合统计结果、图表、数据审计元数据与复现源代码。
 - **低频对齐说明：** 低频宏观序列（`CPI`、`M2`、`GFDEBTN`、`WGC`、`PBOC`）按观测期向后对齐，未按实时发布日 vintage 滞后调整；仅模块 8 的四象限交易信号严格采用 `t-1` 期滞后信息。
 - **免责声明：** 本项目为个人独立完成的学术与研究展示样稿，所有结论均基于历史数据测算，不构成任何投资建议或任何金融机构官方观点。
-- **开源协议：** 源代码遵循 [MIT License](./LICENSE)。
+- **开源协议：** 源代码遵循 [MIT License](LICENSE)。

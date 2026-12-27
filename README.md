@@ -1,20 +1,27 @@
-**English** | [简体中文](./README.zh-CN.md)
+<div align="center">
 
 # Strong USD, Real-Yield Decoupling & RMB Gold Pricing
 
-> Cross-Market Empirical Research on Gold Pricing Regimes, China–US Rate Spreads, SGE Mainboard vs. International Board Spreads, and Cross-Border Hedging (2016–2026)
+**Cross-Market Empirical Research on Gold Pricing Regimes, China–US Rate Spreads, SGE Market Segmentation, and Cross-Border Hedging (2016–2026)**
 
-![Sample](https://img.shields.io/badge/Sample-2016--2026-1B365D?style=flat-square)
-![Series](https://img.shields.io/badge/Data_Series-36_%28Wind_%2B_FRED_%2B_Yahoo_%2B_SHFE%29-2A7B88?style=flat-square)
-![Charts](https://img.shields.io/badge/Figures-12_×_300_DPI-C8962E?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)
+**English** · [简体中文](README.zh-CN.md)
 
-**Author:** Chenhao Xi (NYU Stern MS in Quantitative Finance)  
-**Sample Window:** `2016-01-01` to `2026-12-24` (`2,865` LBMA trading days · `2,668` SGE `Au99.99` days · `573` weekly observations · `43` quarterly WGC observations · `131` monthly PBOC observations)  
-**Full Report:** [Macro_Work_Sample_USD_Gold_CNH.pdf](./output/Macro_Work_Sample_USD_Gold_CNH.pdf) · [Direct Download (Raw PDF)](https://raw.githubusercontent.com/yeshiwuyu233/macro-usd-gold-cnh-research/main/output/Macro_Work_Sample_USD_Gold_CNH.pdf) *(13 pages, Chinese, institutional layout)*
+[![Sample](https://img.shields.io/badge/Sample-2016--2026-1B365D?style=flat-square)](data/processed/data_audit.json)
+[![Series](https://img.shields.io/badge/Data_Series-36_Multi--Source-2A7B88?style=flat-square)](data/processed/data_audit.json)
+[![Figures](https://img.shields.io/badge/Figures-12_×_300_DPI-C8962E?style=flat-square)](output/figures)
+[![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square)](requirements.txt)
+[![License: MIT](https://img.shields.io/badge/License-MIT-64748B?style=flat-square)](LICENSE)
+
+[Executive Summary](#executive-summary--headline-findings) · [Visual Highlights](#visual-highlights) · [10-Module Architecture](#research-architecture--10-module-results) · [Quick Reproduction](#quick-reproduction)
+
+[Research Report (ZH PDF, 13 pp.)](output/Macro_Work_Sample_USD_Gold_CNH.pdf) · [Direct Download (Raw PDF)](https://raw.githubusercontent.com/yeshiwuyu233/macro-usd-gold-cnh-research/main/output/Macro_Work_Sample_USD_Gold_CNH.pdf)
+
+</div>
 
 ---
+
+**Author:** Chenhao Xi (NYU Stern MS in Quantitative Finance)  
+**Sample Window:** `2016-01-01` to `2026-12-24` (`2,865` LBMA trading days · `2,668` SGE `Au99.99` days · `573` weekly observations · `43` quarterly WGC observations · `131` monthly PBOC observations)
 
 ## Executive Summary & Headline Findings
 
@@ -156,4 +163,4 @@ python src/04_build_pdf.py
 - **Data Licensing:** No raw Wind Excel workbooks or redistributed Wind time-series CSVs are committed to this repository. Only aggregate empirical statistics, charts, audit metadata, and reproducible code are published.
 - **Vintage Alignment:** Low-frequency macroeconomic series (`CPI`, `M2`, `GFDEBTN`, `WGC`, `PBOC`) are aligned forward by observation period without real-time release-lag vintage adjustment. Only the Module 8 four-quadrant signal enforces strict `t-1` lag discipline.
 - **Disclaimer:** This project is an independent empirical research showcase for academic and analytical exchange only. Nothing herein constitutes investment advice or an official view of any financial institution.
-- **License:** Source code is released under the [MIT License](./LICENSE).
+- **License:** Source code is released under the [MIT License](LICENSE).
