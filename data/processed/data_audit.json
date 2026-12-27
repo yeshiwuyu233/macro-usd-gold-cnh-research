@@ -1,0 +1,601 @@
+{
+  "version": "v3_wind_institutional",
+  "generated_at": "2026-12-27T04:10:01.835101+00:00",
+  "date_range": [
+    "2016-01-01",
+    "2026-12-24"
+  ],
+  "total_raw_series": 36,
+  "fred_series_count": 18,
+  "yahoo_series_count": 4,
+  "sina_series_count": 1,
+  "wind_series_count": 13,
+  "daily_rows_all_calendar": 4011,
+  "daily_trading_days_gold": 2761,
+  "daily_trading_days_lbma": 2865,
+  "daily_trading_days_au9999": 2668,
+  "weekly_rows": 573,
+  "quarterly_rows_wgc": 43,
+  "monthly_rows_pboc": 131,
+  "var6_complete_weeks": 571,
+  "var7_complete_weeks": 571,
+  "identity_max_err": 2.318145675417327e-13,
+  "identity_max_err_spot": 1.9095836023552692e-13,
+  "wind_hygiene": {
+    "file": "wind_macro_gold_fx_2016_2026.xlsx",
+    "sheet5_raw_rows": 4011,
+    "sheet5_weekend_rows_dropped": 1146,
+    "sge_edb_vs_wsd_overlap_days": 2668,
+    "sge_edb_vs_wsd_max_abs_diff_cny": 0.0,
+    "iau_raw_price_days": 2668,
+    "iau_filtered_thin_vol_days": 582,
+    "iau_filtered_outlier_spread_days": 1,
+    "iau_clean_active_days": 2085,
+    "iau_sample_outliers": [
+      {
+        "date": "2021-06-09",
+        "iau_close": 338.32,
+        "au_close": 386.0,
+        "iau_vol_kg": 0.04,
+        "diff_pct": 12.35
+      },
+      {
+        "date": "2020-06-18",
+        "iau_close": 362.6,
+        "au_close": 389.89,
+        "iau_vol_kg": 20.02,
+        "diff_pct": 7.0
+      },
+      {
+        "date": "2020-08-12",
+        "iau_close": 432.9,
+        "au_close": 407.0,
+        "iau_vol_kg": 1.0,
+        "diff_pct": -6.36
+      },
+      {
+        "date": "2020-08-19",
+        "iau_close": 448.82,
+        "au_close": 423.88,
+        "iau_vol_kg": 0.2,
+        "diff_pct": -5.88
+      },
+      {
+        "date": "2023-09-14",
+        "iau_close": 446.85,
+        "au_close": 474.7,
+        "iau_vol_kg": 531.34,
+        "diff_pct": 5.87
+      },
+      {
+        "date": "2023-09-25",
+        "iau_close": 452.13,
+        "au_close": 475.73,
+        "iau_vol_kg": 0.8,
+        "diff_pct": 4.96
+      },
+      {
+        "date": "2023-09-26",
+        "iau_close": 451.17,
+        "au_close": 474.04,
+        "iau_vol_kg": 4016.82,
+        "diff_pct": 4.82
+      },
+      {
+        "date": "2023-09-13",
+        "iau_close": 448.45,
+        "au_close": 470.21,
+        "iau_vol_kg": 535.22,
+        "diff_pct": 4.63
+      }
+    ],
+    "tickers": {
+      "PBOC_Gold_10koz": "M0010048",
+      "SPDR_Gold_oz": "S0105520",
+      "WGC_CB_Net_t": "S0116174",
+      "CFTC_MM_Long": "S0240434",
+      "CFTC_MM_Short": "S0240435",
+      "SGE_AU9999_EDB": "S0035819",
+      "SGE_AU9999_Vol_EDB": "S0035825",
+      "CN10Y": "M0325687",
+      "IAU9999_SGE": "IAU9999.SGE",
+      "AU9999_SGE": "AU9999.SGE",
+      "LBMA_Spot": "SPTAUUSDOZ.IDC",
+      "USDCNY_IB": "USDCNY.IB",
+      "USDCNH_FX": "USDCNH.FX"
+    }
+  },
+  "series": {
+    "DFII10": {
+      "count": 2743,
+      "start": "2016-01-04",
+      "end": "2026-12-22",
+      "weekly_missing": 1,
+      "min": -1.19,
+      "max": 2.95,
+      "last": 2.86
+    },
+    "DGS10": {
+      "count": 2743,
+      "start": "2016-01-04",
+      "end": "2026-12-22",
+      "weekly_missing": 1,
+      "min": 0.52,
+      "max": 5.31,
+      "last": 5.02
+    },
+    "DGS2": {
+      "count": 2743,
+      "start": "2016-01-04",
+      "end": "2026-12-22",
+      "weekly_missing": 1,
+      "min": 0.09,
+      "max": 5.19,
+      "last": 4.85
+    },
+    "T10YIE": {
+      "count": 2745,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 1,
+      "min": 0.5,
+      "max": 3.02,
+      "last": 2.17
+    },
+    "DFF": {
+      "count": 4009,
+      "start": "2016-01-01",
+      "end": "2026-12-22",
+      "weekly_missing": 0,
+      "min": 0.04,
+      "max": 5.33,
+      "last": 4.14
+    },
+    "DTWEXBGS": {
+      "count": 2734,
+      "start": "2016-01-04",
+      "end": "2026-12-18",
+      "weekly_missing": 1,
+      "min": 106.4877,
+      "max": 130.0413,
+      "last": 125.8799
+    },
+    "DEXCHUS": {
+      "count": 2739,
+      "start": "2016-01-04",
+      "end": "2026-12-18",
+      "weekly_missing": 1,
+      "min": 6.2649,
+      "max": 7.3499,
+      "last": 6.703
+    },
+    "DEXJPUS": {
+      "count": 2739,
+      "start": "2016-01-04",
+      "end": "2026-12-18",
+      "weekly_missing": 1,
+      "min": 100.07,
+      "max": 163.86,
+      "last": 161.67
+    },
+    "WTI": {
+      "count": 2746,
+      "start": "2016-01-04",
+      "end": "2026-12-22",
+      "weekly_missing": 1,
+      "min": -36.98,
+      "max": 123.64,
+      "last": 86.64
+    },
+    "VIX": {
+      "count": 2794,
+      "start": "2016-01-04",
+      "end": "2026-12-23",
+      "weekly_missing": 1,
+      "min": 9.14,
+      "max": 82.69,
+      "last": 15.68
+    },
+    "WALCL": {
+      "count": 572,
+      "start": "2016-01-06",
+      "end": "2026-12-16",
+      "weekly_missing": 1,
+      "min": 3759946.0,
+      "max": 8965487.0,
+      "last": 6749679.0
+    },
+    "WTREGEN": {
+      "count": 572,
+      "start": "2016-01-06",
+      "end": "2026-12-16",
+      "weekly_missing": 1,
+      "min": 37563.0,
+      "max": 1816687.0,
+      "last": 849676.0
+    },
+    "RRPONTSYD": {
+      "count": 2737,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 1,
+      "min": 0.0,
+      "max": 2553.716,
+      "last": 0.85
+    },
+    "NFCI": {
+      "count": 573,
+      "start": "2016-01-01",
+      "end": "2026-12-18",
+      "weekly_missing": 0,
+      "min": -0.694,
+      "max": 0.304,
+      "last": -0.438
+    },
+    "BAA10Y": {
+      "count": 2739,
+      "start": "2016-01-04",
+      "end": "2026-12-23",
+      "weekly_missing": 1,
+      "min": 1.36,
+      "max": 4.31,
+      "last": 1.58
+    },
+    "GFDEBTN": {
+      "count": 43,
+      "start": "2016-01-01",
+      "end": "2026-07-01",
+      "weekly_missing": 0,
+      "min": 19264939.0,
+      "max": 40171825.0,
+      "last": 40171825.0
+    },
+    "M2SL": {
+      "count": 131,
+      "start": "2016-01-01",
+      "end": "2026-11-01",
+      "weekly_missing": 0,
+      "min": 12522.2,
+      "max": 23623.4,
+      "last": 23623.4
+    },
+    "CPIAUCSL": {
+      "count": 130,
+      "start": "2016-01-01",
+      "end": "2026-11-01",
+      "weekly_missing": 0,
+      "min": 237.336,
+      "max": 337.476,
+      "last": 337.196
+    },
+    "GC_F": {
+      "count": 2761,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 1,
+      "min": 1073.9,
+      "max": 5318.3999,
+      "last": 3646.7
+    },
+    "DXY": {
+      "count": 2762,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 1,
+      "min": 88.59,
+      "max": 114.11,
+      "last": 106.06
+    },
+    "CNH_F": {
+      "count": 2761,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 1,
+      "min": 6.2627,
+      "max": 7.4075,
+      "last": 6.64
+    },
+    "NDX": {
+      "count": 2761,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 1,
+      "min": 3947.8,
+      "max": 31224.4707,
+      "last": 28003.5098
+    },
+    "SHFE_AU0": {
+      "count": 2667,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 13,
+      "min": 228.2,
+      "max": 1249.12,
+      "last": 788.42
+    },
+    "PBOC_Gold_10koz": {
+      "count": 131,
+      "start": "2016-01-31",
+      "end": "2026-11-30",
+      "weekly_missing": null,
+      "min": 5718.0,
+      "max": 7894.0,
+      "last": 7894.0
+    },
+    "SPDR_Gold_oz": {
+      "count": 2763,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": null,
+      "min": 20607670.85,
+      "max": 41115242.3,
+      "last": 33338202.71
+    },
+    "WGC_CB_Net_t": {
+      "count": 43,
+      "start": "2016-03-31",
+      "end": "2026-09-30",
+      "weekly_missing": 13,
+      "min": -10.5978,
+      "max": 456.9085,
+      "last": 321.2235
+    },
+    "CFTC_MM_Long": {
+      "count": 573,
+      "start": "2016-01-05",
+      "end": "2026-12-21",
+      "weekly_missing": 1,
+      "min": 72016.0,
+      "max": 300070.0,
+      "last": 129294.0
+    },
+    "CFTC_MM_Short": {
+      "count": 573,
+      "start": "2016-01-05",
+      "end": "2026-12-21",
+      "weekly_missing": 1,
+      "min": 1556.0,
+      "max": 197171.0,
+      "last": 23643.0
+    },
+    "CN10Y": {
+      "count": 2738,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 1,
+      "min": 1.4878,
+      "max": 4.0518,
+      "last": 1.5201
+    },
+    "IAU9999_SGE": {
+      "count": 2668,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": null,
+      "min": 222.23,
+      "max": 1247.18,
+      "last": 784.95
+    },
+    "IAU9999_Vol": {
+      "count": 2591,
+      "start": "2016-01-05",
+      "end": "2026-12-24",
+      "weekly_missing": 13,
+      "min": 0.02,
+      "max": 17778.64,
+      "last": 26.6
+    },
+    "AU9999_SGE": {
+      "count": 2668,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 13,
+      "min": 224.77,
+      "max": 1243.02,
+      "last": 785.59
+    },
+    "AU9999_Vol": {
+      "count": 2668,
+      "start": "2016-01-04",
+      "end": "2026-12-24",
+      "weekly_missing": 13,
+      "min": 1794.34,
+      "max": 60963.68,
+      "last": 4616.16
+    },
+    "LBMA_Spot": {
+      "count": 2865,
+      "start": "2016-01-01",
+      "end": "2026-12-24",
+      "weekly_missing": 0,
+      "min": 1061.08,
+      "max": 5413.805,
+      "last": 3634.34
+    },
+    "USDCNY_IB": {
+      "count": 2865,
+      "start": "2016-01-01",
+      "end": "2026-12-24",
+      "weekly_missing": 0,
+      "min": 6.2596,
+      "max": 7.3498,
+      "last": 6.6814
+    },
+    "USDCNH_FX": {
+      "count": 2865,
+      "start": "2016-01-01",
+      "end": "2026-12-24",
+      "weekly_missing": 0,
+      "min": 6.2543,
+      "max": 7.4278,
+      "last": 6.6809
+    },
+    "IAU9999_SGE_Clean": {
+      "count": 2085,
+      "start": "2016-01-06",
+      "end": "2026-12-24",
+      "weekly_missing": 48,
+      "min": 229.25,
+      "max": 1247.18,
+      "last": 784.95
+    }
+  },
+  "latest_values": {
+    "DFII10": {
+      "date": "2026-12-22",
+      "value": 2.86
+    },
+    "DGS10": {
+      "date": "2026-12-22",
+      "value": 5.02
+    },
+    "DGS2": {
+      "date": "2026-12-22",
+      "value": 4.85
+    },
+    "T10YIE": {
+      "date": "2026-12-24",
+      "value": 2.17
+    },
+    "DFF": {
+      "date": "2026-12-22",
+      "value": 4.14
+    },
+    "DTWEXBGS": {
+      "date": "2026-12-18",
+      "value": 125.8799
+    },
+    "DEXCHUS": {
+      "date": "2026-12-18",
+      "value": 6.703
+    },
+    "DEXJPUS": {
+      "date": "2026-12-18",
+      "value": 161.67
+    },
+    "WTI": {
+      "date": "2026-12-22",
+      "value": 86.64
+    },
+    "VIX": {
+      "date": "2026-12-23",
+      "value": 15.68
+    },
+    "WALCL": {
+      "date": "2026-12-16",
+      "value": 6749679.0
+    },
+    "WTREGEN": {
+      "date": "2026-12-16",
+      "value": 849676.0
+    },
+    "RRPONTSYD": {
+      "date": "2026-12-24",
+      "value": 0.85
+    },
+    "NFCI": {
+      "date": "2026-12-18",
+      "value": -0.438
+    },
+    "BAA10Y": {
+      "date": "2026-12-23",
+      "value": 1.58
+    },
+    "GFDEBTN": {
+      "date": "2026-07-01",
+      "value": 40171825.0
+    },
+    "M2SL": {
+      "date": "2026-11-01",
+      "value": 23623.4
+    },
+    "CPIAUCSL": {
+      "date": "2026-11-01",
+      "value": 337.196
+    },
+    "GC_F": {
+      "date": "2026-12-24",
+      "value": 3646.7
+    },
+    "DXY": {
+      "date": "2026-12-24",
+      "value": 106.06
+    },
+    "CNH_F": {
+      "date": "2026-12-24",
+      "value": 6.64
+    },
+    "NDX": {
+      "date": "2026-12-24",
+      "value": 28003.5098
+    },
+    "SHFE_AU0": {
+      "date": "2026-12-24",
+      "value": 788.42
+    },
+    "PBOC_Gold_10koz": {
+      "date": "2026-11-30",
+      "value": 7894.0
+    },
+    "SPDR_Gold_oz": {
+      "date": "2026-12-24",
+      "value": 33338202.71
+    },
+    "WGC_CB_Net_t": {
+      "date": "2026-09-30",
+      "value": 321.2235
+    },
+    "CFTC_MM_Long": {
+      "date": "2026-12-21",
+      "value": 129294.0
+    },
+    "CFTC_MM_Short": {
+      "date": "2026-12-21",
+      "value": 23643.0
+    },
+    "CN10Y": {
+      "date": "2026-12-24",
+      "value": 1.5201
+    },
+    "IAU9999_SGE": {
+      "date": "2026-12-24",
+      "value": 784.95
+    },
+    "IAU9999_Vol": {
+      "date": "2026-12-24",
+      "value": 26.6
+    },
+    "AU9999_SGE": {
+      "date": "2026-12-24",
+      "value": 785.59
+    },
+    "AU9999_Vol": {
+      "date": "2026-12-24",
+      "value": 4616.16
+    },
+    "LBMA_Spot": {
+      "date": "2026-12-24",
+      "value": 3634.34
+    },
+    "USDCNY_IB": {
+      "date": "2026-12-24",
+      "value": 6.6814
+    },
+    "USDCNH_FX": {
+      "date": "2026-12-24",
+      "value": 6.6809
+    },
+    "IAU9999_SGE_Clean": {
+      "date": "2026-12-24",
+      "value": 784.95
+    }
+  },
+  "notes": [
+    "样本截至 2026-12-24。CPI/M2 同比预留历史缓冲，低频 ffill 按观测期向后对齐，未处理实时发布日滞后和历史修订（vintage）。仅四象限交易信号采用 t-1 周信息。",
+    "CN10Y 为 Wind M0325687 中国货币网（CFETS）10Y 国债收益率。CN_US_10Y_Spread_exact 仅在 CN10Y、DGS10 同日均非空时相减（百分点），CN_US_10Y_bps 则沿用各自前值。",
+    "Wind Sheet5 weekend forward-fill rows strictly removed (dayofweek < 5) before panel merge or volatility estimation.",
+    "IAU9999.SGE 仅保留正价格，缺失成交量按零处理。剔除 volume < 10 kg 或 (volume < 50 kg and |AU9999 - IAU9999|/AU9999 > 5%)。",
+    "Native quarterly_gold_panel.csv and monthly_pboc_panel.csv exported so WGC/PBOC regressions avoid forward-fill pseudo-replication.",
+    "SGE Au99.99 vs LBMA Spot (CFETS USDCNY.IB) gives true institutional spot-to-spot comparison; SHFE AU0 vs COMEX retained as futures robustness."
+  ]
+}

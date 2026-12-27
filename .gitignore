@@ -1,0 +1,15 @@
+# Python / OS / Scratch
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+/tmp/
+
+# Licensed Wind terminal exports & derived full time-series CSV panels
+data/wind/
+data/raw/
+data/processed/*.csv
+
+# Intermediate HTML build artifacts
+output/*.html
